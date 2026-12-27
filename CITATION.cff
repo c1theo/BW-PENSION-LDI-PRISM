@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use BW-PENSION-LDI-PRISM, please cite this preprint."
+title: "BW-PENSION-LDI-PRISM: 34-Year Zero-Leakage Institutional Defined-Benefit Pension LDI, Funding-Ratio Solvency, and Duration-Inflation Matching Benchmark (1992-2025)"
+authors:
+  - family-names: Aslam
+    given-names: Deen
+    affiliation: "BespokeWorks AI Ltd"
+  - family-names: Coleman
+    given-names: Theo
+    affiliation: "BespokeWorks AI Ltd"
+date-released: 2026-12-27
+license: MIT
+url: "https://github.com/c1theo/BW-PENSION-LDI-PRISM"
